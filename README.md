@@ -507,8 +507,8 @@ Ce projet est développé dans le cadre d'un projet académique pour l'ENSAA.
 
 ## 🎓 Équipe de Développement
 
-- **Ahmed Belkadi** - Développeur 1
-- **Maroune Haidouch** - Développeur 2
+- **[Ahmed Belkadi](https://github.com/AhmedBelkadi)** - Développeur 1
+- **[Marouane Haidouch](https://github.com/Haidouch)** - Développeur 2
 
 **Encadrant** : Madame Zahra Benider  
 **Établissement** : ENSA Agadir  
