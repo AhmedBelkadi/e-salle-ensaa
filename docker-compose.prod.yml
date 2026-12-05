@@ -37,7 +37,7 @@ services:
     build: .
     container_name: esalle-webapp-prod
     environment:
-      DB_URL: jdbc:postgresql://postgres:5432/${DB_NAME:-esalle_ensaa}
+      DB_URL: jdbc:postgresql://postgres:5432/${DB_NAME:-esalle_ensaa}?sslmode=disable
       DB_USERNAME: ${DB_USER:-postgres}
       DB_PASSWORD: ${DB_PASSWORD}
       JAVA_OPTS: "-Xmx1g -Xms512m -Dspring.profiles.active=production"

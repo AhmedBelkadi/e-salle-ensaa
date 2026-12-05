@@ -33,7 +33,7 @@ services:
     env_file:
       - .env
     environment:
-      DB_URL: ${DB_URL:-jdbc:postgresql://postgres:5432/esalle_ensaa}
+      DB_URL: ${DB_URL:-jdbc:postgresql://postgres:5432/esalle_ensaa?sslmode=disable}
       DB_USERNAME: ${DB_USERNAME:-postgres}
       DB_PASSWORD: ${DB_PASSWORD:-password}
       HIBERNATE_DDL_AUTO: ${HIBERNATE_DDL_AUTO:-update}

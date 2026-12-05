@@ -261,10 +261,10 @@ docker-compose up -d
 
 L'application crée automatiquement des comptes de test au démarrage (via `DataInitializer`) :
 
-- **Admin** : admin@ensaa.ma / password
-- **Coordinateur** : coord@ensaa.ma / password
-- **Professeur** : prof@ensaa.ma / password
-- **Membre Club** : club@ensaa.ma / password
+- **Admin** : admin@ensaa.ma / password123
+- **Coordinateur** : coord@ensaa.ma / password123
+- **Professeur** : prof@ensaa.ma / password123
+- **Membre Club** : club@ensaa.ma / password123
 
 ---
 
@@ -401,10 +401,10 @@ L'application crée automatiquement des comptes de test au démarrage :
 
 | Rôle | Email | Mot de passe |
 |------|-------|--------------|
-| Admin | admin@ensaa.ma | password |
-| Coordinateur | coord@ensaa.ma | password |
-| Professeur | prof@ensaa.ma | password |
-| Membre Club | club@ensaa.ma | password |
+| Admin | admin@ensaa.ma | password123 |
+| Coordinateur | coord@ensaa.ma | password123 |
+| Professeur | prof@ensaa.ma | password123 |
+| Membre Club | club@ensaa.ma | password123 |
 
 ### Tests Manuels
 
