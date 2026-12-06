@@ -121,24 +121,16 @@ E-Salle ENSAA est une application web complète développée en **Java EE** pour
 
 ```bash
 # 1. Cloner le projet
-git clone <repository-url>
-cd my-webapp
+git clone https://github.com/AhmedBelkadi/e-salle-ensaa.git
+cd e-salle-ensaa
 
-# 2. Générer le fichier .env
-# Windows
-.\generate-env.ps1
-
-# Linux/Mac
-chmod +x generate-env.sh
-./generate-env.sh
-
-# 3. Builder Tailwind CSS (optionnel mais recommandé)
-npm install
-npm run build:css
-
-# 4. Démarrer avec Docker Compose
-docker-compose up --build -d
+# 2. Démarrer avec Docker Compose (PostgreSQL + application)
+docker compose up --build -d
 ```
+
+Aucun fichier `.env` n'est nécessaire : les valeurs par défaut conviennent pour une démo locale. Pour les personnaliser, créez un fichier `.env` (voir `env.example`) et définissez `DB_URL`, `DB_USERNAME` et `DB_PASSWORD`.
+
+Le reverse proxy Nginx (HTTPS) est optionnel : fournissez vos certificats dans `docker/ssl/` (voir `docker/nginx/README.md`) puis lancez `docker compose --profile proxy up -d`.
 
 L'application sera accessible sur : **http://localhost:8080**
 

@@ -6,7 +6,8 @@ services:
     image: postgres:15-alpine
     container_name: esalle-postgres
     env_file:
-      - .env
+      - path: .env
+        required: false
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-esalle_ensaa}
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
@@ -31,7 +32,8 @@ services:
     build: .
     container_name: esalle-webapp
     env_file:
-      - .env
+      - path: .env
+        required: false
     environment:
       DB_URL: ${DB_URL:-jdbc:postgresql://postgres:5432/esalle_ensaa?sslmode=disable}
       DB_USERNAME: ${DB_USERNAME:-postgres}
@@ -59,6 +61,7 @@ services:
   # Nginx Reverse Proxy 
   nginx:
     image: nginx:alpine
+    profiles: ["proxy"]
     container_name: esalle-nginx
     ports:
       - "80:80"
